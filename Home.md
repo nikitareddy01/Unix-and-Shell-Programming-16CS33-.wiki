@@ -7,6 +7,7 @@ It may be used to introspect and control the state of the **systemd**(1) login m
  
 ## command option:
 1.loginctl -a
+
 Description
 
 When Showing session/user/seat properties,show all properties regardless of whether they are set or not.
