@@ -1,4 +1,4 @@
-![](a.png)# * Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
+![](a.png)![](a.png)# * Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
 ##  command :loginctl
 [](login.png)
 Description
