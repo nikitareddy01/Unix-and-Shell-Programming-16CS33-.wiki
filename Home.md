@@ -11,7 +11,7 @@ It may be used to introspect and control the state of the **systemd**(1) login m
 Description
 
 When Showing session/user/seat properties,show all properties regardless of whether they are set or not.
-
+![screenshot 13](https://user-images.githubusercontent.com/43108647/45732999-73938300-bbfc-11e8-835d-72ec69a1d7e8.png)
 ## 2.loginctl -p
 
 Description
