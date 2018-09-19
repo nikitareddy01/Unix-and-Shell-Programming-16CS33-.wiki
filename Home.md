@@ -1,6 +1,6 @@
 # * Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
 ##  command :loginctl
-![](login.png)
+[](login.png)
 Description
 
 It may be used to introspect and control the state of the **systemd**(1) login manager system-logind.service(8)
