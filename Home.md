@@ -1,6 +1,6 @@
 # * Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
 ##  command :loginctl
-
+![]( 	login.png)
 Description
 
 It may be used to introspect and control the state of the **systemd**(1) login manager system-logind.service(8)
@@ -8,7 +8,7 @@ It may be used to introspect and control the state of the **systemd**(1) login m
 ## command option:
 ## 1.loginctl -a
 
-Description![]( 	login.png)
+Description
 
 When Showing session/user/seat properties,show all properties regardless of whether they are set or not.
 ## 2.loginctl -p
