@@ -5,6 +5,9 @@ Description
 
 It may be used to introspect and control the state of the **systemd**(1) login manager system-logind.service(8)
 
+
+![login](https://user-images.githubusercontent.com/43108647/45821732-91014380-bd07-11e8-83ec-b2eb4580ed00.png)
+
  
 ## command option:
 
