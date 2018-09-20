@@ -17,6 +17,9 @@ Description
 
 When Showing session/user/seat properties,show all properties regardless of whether they are set or not.
 
+![a](https://user-images.githubusercontent.com/43108647/45822420-0f121a00-bd09-11e8-8db1-7281c9bfe09e.png)
+
+
 
 ## 2.loginctl -p
 
