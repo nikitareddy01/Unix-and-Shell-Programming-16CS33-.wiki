@@ -1,10 +1,10 @@
-![](a.png)![](a.png)# * Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
+* Welcome to the Unix-and-Shell-Programming-16CS33- wiki!
 ##  command :loginctl
-[](login.png)
+
 Description
 
 It may be used to introspect and control the state of the **systemd**(1) login manager system-logind.service(8)
- 
+ ![login](https://user-images.githubusercontent.com/43108647/45806786-8a5ed600-bcdf-11e8-9b9b-5a5d1ec13995.png)
 ## command option:
 ## 1.loginctl -a
 
